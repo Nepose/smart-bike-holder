@@ -1,0 +1,101 @@
+\documentclass{beamer}
+\usetheme{Copenhagen}
+\usecolortheme{seahorse}
+
+\usepackage[T1]{fontenc}
+
+\title[Integracja roweru i zbiorkomu] {Integracja roweru i transportu miejskiego Warszawy}
+\subtitle{Dlaczego jednoślad, ulica i metro wcale się nie gryzą?}
+\author[Zespół BAJK]{
+	B. Bagiński \and 
+	A. Kuryś \and
+	J. Dollani \and
+	K. Breiva
+}
+\institute[WEiTI PW]{
+	Wydział Elektroniki i Technik Informacyjnych \newline
+	Politechnika Warszawska
+}
+\date[30 XI 2024]{Prezentacja PBL1, 30 listopada 2024}
+
+\begin{document}
+		
+	\begin{frame}
+		\maketitle
+	\end{frame}
+	
+	\begin{frame}{Agenda}
+		\tableofcontents
+	\end{frame}
+
+	\section[Wprowadzenie]{Wprowadzenie do tematu}
+	\begin{frame}{Wprowadzenie do tematu}
+		Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam placerat justo euismod, sollicitudin tellus ac, tincidunt nulla. Vestibulum maximus massa id nibh semper auctor. Ut tempus sem vel tellus luctus congue. Aliquam condimentum feugiat facilisis. Nulla eu lobortis augue, eget convallis tortor. Duis magna tellus, posuere et condimentum eu, imperdiet ut nulla. Proin leo lorem, consectetur quis egestas dignissim, maximus sit amet sapien.
+	\end{frame}
+	
+	\section[Problematyka]{Zamysł projektu}
+		\begin{frame}{Zamysł projektu}
+			content...
+			\begin{alertblock}{Zauważ rzecz!}
+				Ten slajd nie należy do żadnej z podsekcji!
+			\end{alertblock}
+		\end{frame}
+	
+	\subsection[Hmmm? v2]{Sample title v2}
+		\begin{frame}{Zamysł projektu v2}
+		Some another content...
+		\newline
+		\begin{exampleblock}{Czy podsekcja może mieć dwa slajdy?}
+			Może, tylko po co?
+		\end{exampleblock}
+		\end{frame}
+
+	\subsection[Hmmm? v4]{Sample title v4}
+		\begin{frame}{Zamysł projektu}
+			Some another content...
+		\end{frame}
+	
+	\section[Itemizacja]{Wyliczanie rzeczy}
+	
+	\subsection[Punkty]{Lista nienumerowana}
+		\begin{frame}{Wyliczanie rzeczy}{czyli jak zrobić więcej niż jeden slajd?}
+			\begin{itemize}
+				\item<1-> sample
+				\item<2-> sample another!
+				\item<3-> lorem
+				ipsum
+				dolor sit amet.
+				\item<1-> sample another again!
+			\end{itemize}
+		\end{frame}
+	
+	\subsection[Tabela]{Ładna tabelka!}
+		\begin{frame}{Wyliczanie rzeczy vol.2}{a gdyby zaprezentować dane w tabelce?}
+			\begin{tabular}{|c|c|c|}
+				\hline
+				\textbf{Date} & \textbf{Instructor} & \textbf{Title} \\
+				\hline
+				WS 04/05 & Sascha Frank & First steps with  \LaTeX  \\
+				\hline
+				SS 05 & Sascha Frank & \LaTeX \ Course serial \\
+				\hline
+			\end{tabular}
+		\end{frame}
+	
+		\begin{frame}{Wyliczanie rzeczy vol.3}{tak, można zrobić dwa slajdy w jednej podsekcji!}
+			\begin{tabular}{c|c|c}
+				A & B & C \\ 
+				\pause 
+				1 & 2 & 3 \\  
+				\pause 
+				A & B & C \\ 
+			\end{tabular}
+		\end{frame}
+	
+	% Dobra praktyka MADI? XD
+	\section*{}
+	\begin{frame}
+		\titlepage
+	\end{frame}
+	
+\end{document}
